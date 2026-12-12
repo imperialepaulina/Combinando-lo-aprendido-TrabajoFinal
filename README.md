@@ -1,2 +1,6 @@
-# Combinando-lo-aprendido-TrabajoFinal
-integrantes: Abba Joaquín, Imperiale Paulina, Lucero Jeremías y Roda Santino.
+# Combinando-lo-aprendido-Trabajo-Final.
+Integrantes:
+Abba Joaquin,
+Imperiale Paulina, 
+Lucero Jeremias,
+Roda Santino.
